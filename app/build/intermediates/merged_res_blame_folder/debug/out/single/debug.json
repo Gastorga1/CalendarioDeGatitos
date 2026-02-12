@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_gatito_atigrado.png.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/gatito_atigrado.png"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/layout_activity_main.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_lock.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/layout_dialog_add_task.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/layout/dialog_add_task.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_siames.png.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/siames.png"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_importance_tag_background.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/importance_tag_background.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_add.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/layout_activity_store.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/layout/activity_store.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_cat_preview_background.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/cat_preview_background.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_clock.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_store.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_store.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/layout_item_task.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_cat_notification.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_cat_notification.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_points_background.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/points_background.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_cat_default.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/cat_default.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_naranja.png.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/naranja.png"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/xml_backup_rules.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_star.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_blanconegro.png.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/blanconegro.png"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_back.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_close.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/layout_item_store.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/layout/item_store.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_delete.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.calendariogatito.app-merged_res-43:/drawable_ic_check.xml.flat",
+        "source": "com.example.calendariogatito.app-main-45:/drawable/ic_check.xml"
+    }
+]

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendario Gatito</string>
+    
+    <!-- Main Activity -->
+    <string name="cat_description">Gatito mascota</string>
+    <string name="points_icon">Icono de puntos</string>
+    <string name="store_button">Botón de tienda</string>
+    <string name="add_task">Agregar tarea</string>
+    <string name="no_tasks_message">¡No hay tareas para hoy! 🎉\nEl gatito está feliz 😺</string>
+    
+    <!-- Task Item -->
+    <string name="delete_task">Eliminar tarea</string>
+    
+    <!-- Add Task Dialog -->
+    <string name="task_title">Título de la tarea</string>
+    <string name="task_description">Descripción (opcional)</string>
+    <string name="date">Fecha</string>
+    <string name="time">Hora</string>
+    <string name="importance">Nivel de importancia</string>
+    <string name="importance_low">🌙 Baja (cada 2 horas)</string>
+    <string name="importance_medium">⭐ Media (cada 1 hora)</string>
+    <string name="importance_high">🔥 Alta (cada 30 minutos)</string>
+    <string name="importance_urgent">⚡ Urgente (cada 15 minutos)</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    
+    <!-- Store Activity -->
+    <string name="store">Tienda</string>
+    <string name="cat_skin">Piel del gatito</string>
+    <string name="cat_hat">Sombrero del gatito</string>
+    <string name="cat_accessory">Accesorio del gatito</string>
+    <string name="skins">Pieles</string>
+    <string name="hats">Sombreros</string>
+    <string name="accessories">Accesorios</string>
+    <string name="buy">Comprar</string>
+    <string name="equip">Equipar</string>
+    <string name="equipped">Equipado</string>
+    <string name="locked">Bloqueado</string>
+    <string name="insufficient_points">No tienes suficientes puntos</string>
+    <string name="purchase_success">¡Compra exitosa! 🎉</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Recordatorios de Gatito</string>
+    <string name="notification_channel_description">Notificaciones de tareas pendientes</string>
+    <string name="complete">Completar</string>
+    <string name="ignore">Ignorar</string>
+    
+    <!-- Messages -->
+    <string name="task_completed">¡Tarea completada! +%d puntos 🎉</string>
+    <string name="task_ignored">Tarea ignorada. Sin puntos esta vez 😿</string>
+</resources>

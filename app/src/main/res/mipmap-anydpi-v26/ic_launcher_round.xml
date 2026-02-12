@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Fondo circular -->
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M54,54m-54,0a54,54 0,1,1 108,0a54,54 0,1,1 -108,0"/>
+    
+    <!-- Círculo interior más claro -->
+    <path
+        android:fillColor="#FFB3D1"
+        android:pathData="M54,54m-40,0a40,40 0,1,1 80,0a40,40 0,1,1 -80,0"/>
+    
+    <!-- Orejas del gatito -->
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M35,30 L30,20 L40,25 Z"/>
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M73,30 L68,25 L78,20 Z"/>
+    
+    <!-- Cabeza del gatito -->
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M54,35 C45,35 38,42 38,51 C38,60 45,67 54,67 C63,67 70,60 70,51 C70,42 63,35 54,35 Z"/>
+    
+    <!-- Ojo izquierdo -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M47,49 m-2.5,0 a2.5,2.5 0,1,1 5,0 a2.5,2.5 0,1,1 -5,0"/>
+    
+    <!-- Ojo derecho -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M61,49 m-2.5,0 a2.5,2.5 0,1,1 5,0 a2.5,2.5 0,1,1 -5,0"/>
+    
+    <!-- Nariz -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,53 L52,55 L56,55 Z"/>
+    
+    <!-- Boca -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:pathData="M54,55 L54,58 M54,58 C52,59 50,59 48,58 M54,58 C56,59 58,59 60,58"/>
+</vector>

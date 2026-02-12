@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Indicador de importancia -->
+        <View
+            android:id="@+id/importanceIndicator"
+            android:layout_width="6dp"
+            android:layout_height="0dp"
+            android:background="@color/importance_low"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Checkbox -->
+        <CheckBox
+            android:id="@+id/taskCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            app:layout_constraintStart_toEndOf="@id/importanceIndicator"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Título de la tarea -->
+        <TextView
+            android:id="@+id/taskTitleTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Título de la tarea"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginStart="8dp"
+            app:layout_constraintStart_toEndOf="@id/taskCheckBox"
+            app:layout_constraintEnd_toStartOf="@id/deleteButton"
+            app:layout_constraintTop_toTopOf="@id/taskCheckBox" />
+
+        <!-- Descripción de la tarea -->
+        <TextView
+            android:id="@+id/taskDescriptionTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Descripción"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="4dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintStart_toStartOf="@id/taskTitleTextView"
+            app:layout_constraintEnd_toEndOf="@id/taskTitleTextView"
+            app:layout_constraintTop_toBottomOf="@id/taskTitleTextView" />
+
+        <!-- Hora de la tarea -->
+        <TextView
+            android:id="@+id/taskTimeTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10:00 AM"
+            android:textSize="12sp"
+            android:textColor="@color/text_tertiary"
+            android:layout_marginTop="8dp"
+            android:drawableStart="@drawable/ic_clock"
+            android:drawablePadding="4dp"
+            app:layout_constraintStart_toStartOf="@id/taskTitleTextView"
+            app:layout_constraintTop_toBottomOf="@id/taskDescriptionTextView" />
+
+        <!-- Etiqueta de importancia -->
+        <TextView
+            android:id="@+id/importanceTagTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alta"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:background="@drawable/importance_tag_background"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:layout_marginStart="8dp"
+            app:layout_constraintStart_toEndOf="@id/taskTimeTextView"
+            app:layout_constraintTop_toTopOf="@id/taskTimeTextView"
+            app:layout_constraintBottom_toBottomOf="@id/taskTimeTextView" />
+
+        <!-- Botón eliminar -->
+        <ImageButton
+            android:id="@+id/deleteButton"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_delete"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/delete_task"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

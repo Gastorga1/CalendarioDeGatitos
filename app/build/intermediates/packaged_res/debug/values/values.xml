@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFF8F9</color>
+    <color name="black">#000000</color>
+    <color name="error">#B00020</color>
+    <color name="gray">#BDBDBD</color>
+    <color name="importance_high">#FF9800</color>
+    <color name="importance_low">#4CAF50</color>
+    <color name="importance_medium">#2196F3</color>
+    <color name="importance_urgent">#F44336</color>
+    <color name="primary">#FF6B9D</color>
+    <color name="primary_dark">#E85A8A</color>
+    <color name="primary_light">#FFB3D1</color>
+    <color name="secondary">#FFA726</color>
+    <color name="secondary_dark">#F57C00</color>
+    <color name="secondary_light">#FFD54F</color>
+    <color name="success">#4CAF50</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#2D2D2D</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_tertiary">#9E9E9E</color>
+    <color name="white">#FFFFFF</color>
+    <string name="accessories">Accesorios</string>
+    <string name="add_task">Agregar tarea</string>
+    <string name="app_name">Calendario Gatito</string>
+    <string name="buy">Comprar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="cat_accessory">Accesorio del gatito</string>
+    <string name="cat_description">Gatito mascota</string>
+    <string name="cat_hat">Sombrero del gatito</string>
+    <string name="cat_skin">Piel del gatito</string>
+    <string name="complete">Completar</string>
+    <string name="date">Fecha</string>
+    <string name="delete_task">Eliminar tarea</string>
+    <string name="equip">Equipar</string>
+    <string name="equipped">Equipado</string>
+    <string name="hats">Sombreros</string>
+    <string name="ignore">Ignorar</string>
+    <string name="importance">Nivel de importancia</string>
+    <string name="importance_high">🔥 Alta (cada 30 minutos)</string>
+    <string name="importance_low">🌙 Baja (cada 2 horas)</string>
+    <string name="importance_medium">⭐ Media (cada 1 hora)</string>
+    <string name="importance_urgent">⚡ Urgente (cada 15 minutos)</string>
+    <string name="insufficient_points">No tienes suficientes puntos</string>
+    <string name="locked">Bloqueado</string>
+    <string name="no_tasks_message">¡No hay tareas para hoy! 🎉\nEl gatito está feliz 😺</string>
+    <string name="notification_channel_description">Notificaciones de tareas pendientes</string>
+    <string name="notification_channel_name">Recordatorios de Gatito</string>
+    <string name="points_icon">Icono de puntos</string>
+    <string name="purchase_success">¡Compra exitosa! 🎉</string>
+    <string name="save">Guardar</string>
+    <string name="skins">Pieles</string>
+    <string name="store">Tienda</string>
+    <string name="store_button">Botón de tienda</string>
+    <string name="task_completed">¡Tarea completada! +%d puntos 🎉</string>
+    <string name="task_description">Descripción (opcional)</string>
+    <string name="task_ignored">Tarea ignorada. Sin puntos esta vez 😿</string>
+    <string name="task_title">Título de la tarea</string>
+    <string name="time">Hora</string>
+    <style name="Theme.CalendarioGatito" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        
+        
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <style name="Theme.CalendarioGatito.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

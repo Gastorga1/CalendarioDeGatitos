@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Orejas -->
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M7,3 L5,7 L9,7 Z"/>
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M17,3 L15,7 L19,7 Z"/>
+    <!-- Cabeza -->
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M12,6 C8.5,6 6,8.5 6,12 C6,15.5 8.5,18 12,18 C15.5,18 18,15.5 18,12 C18,8.5 15.5,6 12,6 Z"/>
+    <!-- Ojo izquierdo (círculo como path) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M9.5,11 m-1,0 a1,1 0,1,1 2,0 a1,1 0,1,1 -2,0"/>
+    <!-- Ojo derecho (círculo como path) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M14.5,11 m-1,0 a1,1 0,1,1 2,0 a1,1 0,1,1 -2,0"/>
+    <!-- Nariz -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12,13 L11,14 L13,14 Z"/>
+    <!-- Bigotes izquierdos -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="0.5"
+        android:pathData="M6,12 L3,11 M6,13 L3,14"/>
+    <!-- Bigotes derechos -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="0.5"
+        android:pathData="M18,12 L21,11 M18,13 L21,14"/>
+</vector>
